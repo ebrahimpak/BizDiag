@@ -281,7 +281,7 @@ contribute to organizational objectives.
       <strong>Unit 03 – Business Model Intelligence: BizModelCanvas Suite</strong>
       <br><br>
       <a href="https://www.youtube.com/watch?v=ZQY8F2PGBE8">
-        <img src="https://img.youtube.com/vi/ZQY8F2PGBE8/mqdefault.jpg"
+        <img src="logo/img/JCodices_Unit03.png"
              alt="Unit 03 – Business Model Intelligence: BizModelCanvas Suite" width="180">
       </a>
     </td>
