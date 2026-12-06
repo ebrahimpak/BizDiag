@@ -276,6 +276,16 @@ contribute to organizational objectives.
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Unit 03 – Business Model Intelligence: BizModelCanvas Suite</strong>
+      <br><br>
+      <a href="https://www.youtube.com/watch?v=ZQY8F2PGBE8">
+        <img src="https://img.youtube.com/vi/ZQY8F2PGBE8/mqdefault.jpg"
+             alt="Unit 03 – Business Model Intelligence: BizModelCanvas Suite" width="180">
+      </a>
+    </td>
+  </tr>
 </table>
 
 *More educational units are planned as part of this ongoing course.*
