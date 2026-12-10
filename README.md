@@ -35,76 +35,108 @@ as structured data for analysis, automation, decision support, and strategy.
 
 ## Table of Contents
 
-- [1. Overview](#1-overview)
-- [2. Research Foundation](#2-research-foundation)
-    - [2.1 Research Foundation](#21-research-foundation)
-    - [2.2 Learning Resources](#22-learning-resources)
-- [3. Key Capabilities](#3-key-capabilities)
-    - [3.1 Business_IT_Alignment](#business-it-alignment)
+- [1. BizDiag-Premium](#1-bizdiag-premium-customized-enterprise-architecture-intelligence)
+- [2. Overview](#2-overview)
+- [3. Research Foundation](#3-research-foundation)
+    - [3.1 Research Foundation](#31-research-foundation)
+    - [3.2 Learning Resources](#32-learning-resources)
+- [4. Key Capabilities](#4-key-capabilities)
+    - [4.1 Business_IT_Alignment](#business-it-alignment)
         - [Detailed documentation](Business_IT_Alignment/BUSINESS-IT_ALIGNMENT_DOCUMENTATION.md)
-        - [3.1.1 A Business–IT Alignment/Misalignment Analysis](#business-it-alignment-analysis)
-        - [3.1.2 Business-IT Alignment Research Methodology](#business-it-alignment-research-methodology)
-    - [3.2 ClientServer_DB: Client/Server and Data Integration Modules](#clientserver-db)
-        - [3.2.1 DB_Log](#clientserver-db-log)
-        - [3.2.2 GraalJS_ClientServer_Template](#clientserver-db-graaljs-clientserver-template)
-        - [3.2.3 GraalJS_Element_RESTLogger](#clientserver-db-graaljs-element-restlogger)
-        - [3.2.4 GraalJS_NIOLoggerServer](#clientserver-db-graaljs-niologgerserver)
-        - [3.2.5 Java_DBLoggerServer](#clientserver-db-java-dbloggerserver)
-    - [3.3 UML Module](#uml-module)
+        - [4.1.1 A Business–IT Alignment/Misalignment Analysis](#business-it-alignment-analysis)
+        - [4.1.2 Business-IT Alignment Research Methodology](#business-it-alignment-research-methodology)
+    - [4.2 ClientServer_DB: Client/Server and Data Integration Modules](#clientserver-db)
+        - [4.2.1 DB_Log](#clientserver-db-log)
+        - [4.2.2 GraalJS_ClientServer_Template](#clientserver-db-graaljs-clientserver-template)
+        - [4.2.3 GraalJS_Element_RESTLogger](#clientserver-db-graaljs-element-restlogger)
+        - [4.2.4 GraalJS_NIOLoggerServer](#clientserver-db-graaljs-niologgerserver)
+        - [4.2.5 Java_DBLoggerServer](#clientserver-db-java-dbloggerserver)
+    - [4.3 UML Module](#uml-module)
         - [Detailed documentation](UML/UML_MODULE_DOCUMENTATION.md)
-    - [3.4 DocMaker Module](#docmaker-module)
+    - [4.4 DocMaker Module](#docmaker-module)
         - [Detailed documentation](DocMaker/DOCMAKER_DOCUMENTATION.md)
-    - [3.5 Capability-Based Planning](#capability-based-planning)
+    - [4.5 Capability-Based Planning](#capability-based-planning)
         - [Detailed documentation](Capability_Based_Planning/CBP_SUITE_DOCUMENTATION.md)
-        - [3.5.1 CBP Data-Entry Properties and Values](#cbp-data-entry-properties-and-values)
-    - [3.6 BizModelCanvas](#bizmodelcanvas)
+        - [4.5.1 CBP Data-Entry Properties and Values](#cbp-data-entry-properties-and-values)
+    - [4.6 BizModelCanvas](#bizmodelcanvas)
         - [Detailed documentation](BizModelCanvas/BIZMODELCANVAS_DOCUMENTATION.md)
-        - [3.6.1 A Business Model Canvas Generation & Analysis](#business-model-canvas-generation--analysis)
-- [4. Why ArchiMate & jArchi?](#4-why-archimate--jarchi)
-- [5. Technology Stack](#5-technology-stack)
-- [6. Data Flow](#6-data-flow)
-- [7. Modular Architecture](#7-modular-architecture)
-- [8. Extensibility](#8-extensibility)
-- [9. Deployment Capabilities](#9-deployment-capabilities)
-- [10. Intended Users](#10-intended-users)
-- [11. Example Use Cases](#11-example-use-cases)
-    - [11.1 Enterprise Architecture Assessment](#111-enterprise-architecture-assessment)
-    - [11.2 Business–IT Alignment](#112-businessit-alignment)
-    - [11.3 Architecture Data Analysis](#113-architecture-data-analysis)
-    - [11.4 AI-Infused Documentation](#114-ai-infused-documentation)
-    - [11.5 Business Model to Architecture](#115-business-model-to-architecture)
-    - [11.6 Architecture Reporting](#116-architecture-reporting)
-    - [11.7 Custom Architecture Automation](#117-custom-architecture-automation)
-- [12. Installation](#12-installation)
-- [13. Model Input](#13-model-input)
-- [14. Repository Structure](#14-repository-structure)
-- [15. Open Source & Commercial Services](#15-open-source--commercial-services)
-- [16. Design Principles](#16-design-principles)
-    - [16.1 Model as Data](#161-model-as-data)
-    - [16.2 Automation First](#162-automation-first)
-    - [16.3 Open Architecture](#163-open-architecture)
-    - [16.4 Practical Intelligence](#164-practical-intelligence)
-    - [16.5 Human-in-the-Loop](#165-human-in-the-loop)
-    - [16.6 Modular Design](#166-modular-design)
-    - [16.7 Technology Independence](#167-technology-independence)
-- [17. Current Scope](#17-current-scope)
-- [18. Roadmap](#18-roadmap)
-- [19. Contributing](#19-contributing)
-    - [19.1 APA](#191-apa)
-    - [19.2 MLA](#192-mla)
-    - [19.3 Chicago](#193-chicago)
-    - [19.4 IEEE](#194-ieee)
-- [20. Citing BizDiag](#20-citing-bizdiag)
-- [21. License](#21-license)
-- [22. Project](#22-project)
-- [23. Related Documentation](#23-related-documentation)
-- [24. Disclaimer](#24-disclaimer)
-- [25. Author](#25-author)
-- [26. References](#26-references)
+        - [4.6.1 A Business Model Canvas Generation & Analysis](#business-model-canvas-generation--analysis)
+- [5. Why ArchiMate & jArchi?](#5-why-archimate--jarchi)
+- [6. Technology Stack](#6-technology-stack)
+- [7. Data Flow](#7-data-flow)
+- [8. Modular Architecture](#8-modular-architecture)
+- [9. Extensibility](#9-extensibility)
+- [10. Deployment Capabilities](#10-deployment-capabilities)
+- [11. Intended Users](#11-intended-users)
+- [12. Example Use Cases](#12-example-use-cases)
+    - [12.1 Enterprise Architecture Assessment](#121-enterprise-architecture-assessment)
+    - [12.2 Business–IT Alignment](#122-businessit-alignment)
+    - [12.3 Architecture Data Analysis](#123-architecture-data-analysis)
+    - [12.4 AI-Generated Documentation](#124-ai-generated-documentation)
+    - [12.5 Business Model to Architecture](#125-business-model-to-architecture)
+    - [12.6 Architecture Reporting](#126-architecture-reporting)
+    - [12.7 Custom Architecture Automation](#127-custom-architecture-automation)
+- [13. Installation](#13-installation)
+- [14. Model Input](#14-model-input)
+- [15. Repository Structure](#15-repository-structure)
+- [16. Open Source & Commercial Services](#16-open-source--commercial-services)
+- [17. Design Principles](#17-design-principles)
+    - [17.1 Model as Data](#171-model-as-data)
+    - [17.2 Automation First](#172-automation-first)
+    - [17.3 Open Architecture](#173-open-architecture)
+    - [17.4 Practical Intelligence](#174-practical-intelligence)
+    - [17.5 Human-in-the-Loop](#175-human-in-the-loop)
+    - [17.6 Modular Design](#176-modular-design)
+    - [17.7 Technology Independence](#177-technology-independence)
+- [18. Current Scope](#18-current-scope)
+- [19. Roadmap](#19-roadmap)
+- [20. Contributing](#20-contributing)
+- [21. Citing BizDiag](#21-citing-bizdiag)
+    - [21.1 APA](#211-apa)
+    - [21.2 MLA](#212-mla)
+    - [21.3 Chicago](#213-chicago)
+    - [21.4 IEEE](#214-ieee)
+- [22. License](#22-license)
+- [23. Project](#23-project)
+- [24. Related Documentation](#24-related-documentation)
+- [25. Disclaimer](#25-disclaimer)
+- [26. Author](#26-author)
+- [27. References](#27-references)
 
 ---
 
-## 1. **Overview**
+## 1. **BizDiag-Premium: Customized Enterprise Architecture Intelligence**
+
+**BizDiag-Premium** is the private, commercial edition of BizDiag for organizations that need more than an
+open-source toolkit: they need **an architecture solution tailored to their enterprise, their language, their
+systems, and their strategic priorities**. It combines the full BizDiag approach with customer-specific configuration,
+delivery expertise, and an actionable outcome: **an Intelligent Enterprise Architecture Model** documented in
+ArchiMate®.
+
+BizDiag-Premium extends every module to the customer's operating context. This includes:
+
+- **Localized delivery in the customer's language**, including interfaces, reports, and supporting documentation,
+  so architecture teams and stakeholders can use BizDiag more effectively.
+- **Enhanced Capability-Based Planning**, including structured data entry through automatically generated Excel
+  workbooks, simplifying collection, validation, review, and reuse of planning information.
+- **Customized CLI modules for distributed client/server and database architectures**, aligned with the customer's
+  actual technology, integration, security, communication, and deployment requirements.
+- **Extensible client and server models** that can be adapted and expanded for customized distributed systems,
+  including organization-specific services, connections, data flows, and infrastructure patterns.
+- **Enterprise Architecture modeling and delivery**, with the output represented in ArchiMate and consolidated as
+  a tailored enterprise intelligence asset rather than a collection of disconnected diagrams.
+
+**The strategic value is that BizDiag-Premium converts an organization's architecture information into a
+decision-ready, localized, and maintainable intelligence model.** It connects existing capabilities to the customer's
+real models and systems while preserving human judgment, architectural governance, and organizational knowledge.
+
+For purchasers, the value is not only BizDiag-Premium itself. It is the complete package of **configuration,
+customization, enterprise modeling, ArchiMate output, and an enriched Intelligent Enterprise Architecture Model**
+that supports analysis, communication, modernization planning, Business–IT alignment, and informed strategic decisions.
+
+---
+
+## 2. **Overview**
 
 Enterprise Architecture models often contain a significant amount of valuable organizational knowledge, but that 
 information can remain difficult to analyze systematically.
@@ -216,10 +248,10 @@ knowledge and the practical challenges faced by enterprise architects.
 
 ---
 
-## 2. Research Foundation & Learning Resources
+## 3. Research Foundation & Learning Resources
 
 <a id="research-foundation"></a>
-### 2.1 **Research Foundation**
+### 3.1 **Research Foundation**
 
 BizDiag draws on information-systems research methods [3] and Design Science Research [4], alongside research on
 Enterprise Architecture analysis approaches and IT governance [5-6] and practice-based enterprise coherence [7].
@@ -232,10 +264,10 @@ implementations and assessment methodology are original work by the author. A fo
 elaborate on the methodology and its research contributions.
 
 <a id="learning-resources"></a>
-### 2.2 **Learning Resources**
+### 3.2 **Learning Resources**
 
 
-#### 2.2.1 Learning Resources – JCodices: Enterprise Architecture Automation
+#### 3.2.1 Learning Resources – JCodices: Enterprise Architecture Automation
 
 [JCodices](https://www.youtube.com/@JCodices) is an ongoing educational initiative focused on software development, 
 Enterprise Architecture intelligence and automation, analysis of the research underlying EA intelligence, digital 
@@ -295,11 +327,11 @@ Explore more content on the [JCodices YouTube channel](https://www.youtube.com/@
 
 ---
 
-## 3. Key Capabilities
+## 4. Key Capabilities
 
 
 <a id="business-it-alignment"></a>
-### 3.1 **Business_IT_Alignment**
+### 4.1 **Business_IT_Alignment**
 
 <p align="center"><img src="logo/img/Business_IT_Alignment.png" alt="Business-IT Alignment module" width="100%"></p>
 
@@ -319,7 +351,7 @@ Business_IT_Alignment/
 | `BusinessITAlignment_EN.ajs` | Performs the Business–IT alignment/misalignment assessment through jArchi, applies the configurable EA finding catalogue, generates the interactive report, and exports CSV/Excel results. |
 
 <a id="business-it-alignment-analysis"></a>
-#### 3.1.1 A Business–IT Alignment/Misalignment Analysis
+#### 4.1.1 A Business–IT Alignment/Misalignment Analysis
 
 BizDiag's Business_IT_Alignment module includes analysis capabilities intended to help architects investigate
 relationships between business and IT architecture [7-14]. This module has leveraged the previously-conducted studies on
@@ -356,7 +388,7 @@ architecture teams systematically examine areas such as:
 
 
 <a id="business-it-alignment-research-methodology"></a>
-#### 3.1.2 Business-IT Alignment Research Methodology
+#### 4.1.2 Business-IT Alignment Research Methodology
 
 The Business-IT Alignment module implements a five-phase Enterprise Architecture (EA) assessment process, conceptually based on extensive conducted research. This module is grounded in original research conducted by the Ebrahim Pak (2026).The five main phases are as follows [3-4, 15-17]:
 
@@ -407,7 +439,7 @@ Therefore, each finding captures a misalignment JSON object as follows:
 ```
 
 
-### 3.2 **ClientServer_DB**: Client/Server and Data Integration Modules
+### 4.2 **ClientServer_DB**: Client/Server and Data Integration Modules
 
 <a id="clientserver-db"></a>
 
@@ -419,7 +451,7 @@ integrating enterprise architecture data into other software applications. By cl
 `BizDiag-GUI` script, users can access the following five submodules, through their corresponding nested tabs:
 
 <a id="clientserver-db-log"></a>
-#### 3.2.1 DB_Log
+#### 4.2.1 DB_Log
 <p align="center"><img src="logo/img/DB_Log.png" alt="DB_Log [JDBCLog] module" width="100%"></p>
 
 ```
@@ -483,7 +515,7 @@ Potential applications include:
 - Organization-specific analytical models
 
 <a id="clientserver-db-graaljs-clientserver-template"></a>
-#### 3.2.2 GraalJS_ClientServer_Template
+#### 4.2.2 GraalJS_ClientServer_Template
 
 This is a client/server template for Archi. The client is a jArchi script, while the server is a GraalJS application
 with JavaScript outer structure and Java inner structure. The example is a time-server/time-client application that
@@ -497,7 +529,7 @@ and prints the UTF-8 text when a client closes its connection. This event-driven
 client and provides a basis for connection-management and lightweight TCP integration examples.
 
 <a id="clientserver-db-graaljs-element-restlogger"></a>
-#### 3.2.3 GraalJS_Element_RESTLogger
+#### 4.2.3 GraalJS_Element_RESTLogger
 
 ```text
 GraalJS_Element_RESTLogger/
@@ -517,7 +549,7 @@ This module pairs `GraalJSRESTClient.ajs` with `GraalJSRESTServer.js`. The jArch
 data to the GraalJS REST server, which records the received data in H2 for later analysis.
 
 <a id="clientserver-db-graaljs-niologgerserver"></a>
-#### 3.2.4 GraalJS_NIOLoggerServer
+#### 4.2.4 GraalJS_NIOLoggerServer
 
 ```text
 GraalJS_NIOLoggerServer/
@@ -551,7 +583,7 @@ architecture reviews, reporting, data inspection, stakeholder analysis, and furt
 tools.
 
 <a id="clientserver-db-java-dbloggerserver"></a>
-#### 3.2.5 Java_DBLoggerServer
+#### 4.2.5 Java_DBLoggerServer
 
 ```text
 Java_DBLoggerServer/
@@ -579,7 +611,7 @@ providing a deployment option for environments that require a pure-Java server r
 examples illustrate client/server integration patterns for enterprise applications [24].
 
 <a id="uml-module"></a>
-### 3.3 UML Module
+### 4.3 UML Module
 
 <p align="center"><img src="logo/img/uml_1.png" alt="UML module" width="100%"></p>
 
@@ -643,7 +675,7 @@ AI-suggested semantic annotations.
 
 
 <a id="docmaker-module"></a>
-### 3.4 DocMaker Module
+### 4.4 DocMaker Module
 
 <p align="center"><img src="logo/img/DocMaker.png" alt="DocMaker module" width="100%"></p>
 
@@ -868,7 +900,7 @@ Usage notes & caveats
 This allows organizations to select an AI deployment approach appropriate to their technical and information-security
 requirements.
 
-## 3.5 Capability-Based Planning
+## 4.5 Capability-Based Planning
 
 <p align="center"><img src="logo/img/Capability_Based_Planning.png" alt="Capability-Based Planning module" width="100%"></p>
 
@@ -913,7 +945,7 @@ scripts do not infer maturity ratings, strategic impact, targets, actions, or pr
 The seven-move planning method and capability-map practices inform the workflow's modeled stages and inputs [33-37].
 
 <a id="cbp-data-entry-properties-and-values"></a>
-#### 3.5.1 CBP Data-Entry Properties and Values
+#### 4.5.1 CBP Data-Entry Properties and Values
 
 Enter these properties on the **underlying model elements' Properties tabs**, not on the generated view cards. Move 1
 lists the inputs in its worklists. Replace `<YYYY>` with a year configured in the model's `CBP.Increments` property;
@@ -1057,7 +1089,7 @@ three provisional candidates. All candidates require architect review.
 
 
 <a id="bizmodelcanvas"></a>
-### 3.6 **BizModelCanvas**
+### 4.6 **BizModelCanvas**
 
 <p align="center"><img src="logo/img/BizModelCanvas.png" alt="BizModelCanvas module" width="100%"></p>
 
@@ -1106,7 +1138,7 @@ BizModelCanvas/
 | `bmcGenerator.ajs` | Generates the converted ArchiMate representation and related view content. |
 
 <a id="business-model-canvas-generation--analysis"></a>
-#### 3.6.1 A Business Model Canvas Generation & Analysis
+#### 4.6.1 A Business Model Canvas Generation & Analysis
 
 As a module of BizDiag software package, BizModelCanvas collection is a toolkit for analyzing value propositions, 
 producing enhanced views, and converting Business Model Canvas layouts into ArchiMate views. It is built to run inside 
@@ -1189,7 +1221,7 @@ all, if you take care of your business model, your business model will take care
 
 ---
 
-## 4. Why ArchiMate & jArchi?
+## 5. Why ArchiMate & jArchi?
 
 BizDiag is built around the ArchiMate modeling language and the Archi modeling tool, with jArchi providing scripting 
 capabilities [1, 25, 27]. This combination provides a practical foundation for architecture automation:
@@ -1205,7 +1237,7 @@ The result is an architecture environment where models can become more than stat
 
 ---
 
-## 5. Technology Stack
+## 6. Technology Stack
 
 | Technology   | Role                                                                                                                       |
 |--------------|----------------------------------------------------------------------------------------------------------------------------|
@@ -1226,7 +1258,7 @@ The result is an architecture environment where models can become more than stat
 
 ---
 
-## 6. Data Flow
+## 7. Data Flow
 
 A typical BizDiag workflow can be represented as:
 
@@ -1270,7 +1302,7 @@ A typical BizDiag workflow can be represented as:
 
 ---
 
-## 7. Modular Architecture
+## 8. Modular Architecture
 
 BizDiag is not intended to be a single monolithic application.
 
@@ -1288,7 +1320,7 @@ Organizations can also combine or extend components to create architecture workf
 
 ---
 
-## 8. Extensibility
+## 9. Extensibility
 
 BizDiag is designed to be extended.
 
@@ -1311,7 +1343,7 @@ extend the implementation according to the terms of the license.
 
 ---
 
-## 9. Deployment Capabilities
+## 10. Deployment Capabilities
 
 BizDiag components can be used in different deployment scenarios, including:
 
@@ -1326,7 +1358,7 @@ Deployment architecture depends on the specific BizDiag component and its intend
 
 ---
 
-## 10. Intended Users
+## 11. Intended Users
 
 BizDiag is intended for people and organizations working with Enterprise Architecture and related disciplines, including:
 
@@ -1348,7 +1380,7 @@ BizDiag is intended for people and organizations working with Enterprise Archite
 
 ---
 
-## 11. Example Use Cases
+## 12. Example Use Cases
 
 BizDiag can support use cases such as:
 
@@ -1363,7 +1395,7 @@ BizDiag can support use cases such as:
 
 ---
 
-### 11.1 Enterprise Architecture Assessment
+### 12.1 Enterprise Architecture Assessment
 An existing ArchiMate model can be examined through BizDiag's analysis modules to identify structural conditions that
 warrant further architectural investigation. This assessment approach is informed by Design Science Research (DSR):
 the relevance cycle connects the analysis with practical Enterprise Architecture concerns, the design cycle guides the
@@ -1374,7 +1406,7 @@ conditions as definitive judgments; its structured findings serve as evidence fo
 
 ---
 
-### 11.2 Business–IT Alignment
+### 12.2 Business–IT Alignment
 Business and IT architecture relationships can be reviewed together to reveal potentially unsupported capabilities,
 services, applications, or technology dependencies. BizDiag provides a structured, literature-informed assessment
 context in which weak, missing, or conflicting relationships are classified as indicators for further investigation
@@ -1382,14 +1414,14 @@ rather than as automatic statements that a misalignment exists.
 
 ---
 
-### 11.3 Architecture Data Analysis
+### 12.3 Architecture Data Analysis
 Architecture model information can be extracted into structured formats and analyzed as data. This enables teams to
 query element, relationship, property, and view information, combine it with other analytical inputs, and create
 organization-specific SQL or spreadsheet-based investigations without treating the model solely as a visual artifact.
 
 ---
 
-### 11.4 AI-Generated Documentation
+### 12.4 AI-Generated Documentation
 Architecture descriptions and documentation can be enriched through locally hosted LLMs, which help interpret
 selected elements or views and produce draft narratives for review. BizDiag's AI-infused workflows keep model extraction
 and AI interaction separate, support local Ollama deployments, and preserve the role of the enterprise architect as the 
@@ -1397,28 +1429,28 @@ reviewer and final editor of generated content.
 
 ---
 
-### 11.5 Business Model to Architecture
+### 12.5 Business Model to Architecture
 A Business Model Canvas can be analyzed and connected with a corresponding ArchiMate model. BizDiag can help identify
 value propositions and related concepts, transform relevant BMC information into ArchiMate-oriented views, and support
 stakeholder review of the relationship between business model structures and enterprise architecture.
 
 ---
 
-### 11.6 Architecture Reporting
+### 12.6 Architecture Reporting
 Architecture information can be exported in formats such as JSONL, CSV, and Excel for reporting and downstream
 processing. These outputs support architecture reviews, dashboards, data exchange, academic analysis, and integration
 with business tools, while retaining model-derived identifiers and relevant structure where applicable.
 
 ---
 
-### 11.7 Custom Architecture Automation
+### 12.7 Custom Architecture Automation
 Organization-specific scripts and applications can be built around an existing ArchiMate repository. Architects and
 developers can reuse BizDiag's modular patterns to implement local policies, recurring assessments, tailored reports,
 integrations, and transformation workflows that address their operational context.
 
 ---
 
-## 12. Installation
+## 13. Installation
 
 BizDiag consists of multiple components, and installation depends on the specific component being used.
 
@@ -1451,13 +1483,13 @@ must still be started separately as described in the relevant sub-tab.
 
 ---
 
-## 13. Model Input
+## 14. Model Input
 
 BizDiag architecture-analysis workflows operate on ArchiMate models created or maintained in Archi.
 
 ---
 
-## 14. Repository Structure
+## 15. Repository Structure
 
 The repository is organized into module folders at the repository root. Build outputs and IDE metadata are omitted from
 this overview.
@@ -1518,7 +1550,7 @@ Each module folder contains its own scripts, resources, or server-side source fi
 
 ---
 
-## 15. Open Source & Commercial Services
+## 16. Open Source & Commercial Services
 
 BizDiag is released under the CeCILL-B Free Software License, a French-law software license developed by CEA, CNRS,
 and Inria.
@@ -1567,7 +1599,7 @@ maintenance, customization, implementation services, or other professional servi
 
 ---
 
-## 16. Design Principles
+## 17. Design Principles
 
 BizDiag's design principles describe how the suite turns architecture models
 into useful analysis while keeping the model, tools, and human decisions
@@ -1577,7 +1609,7 @@ Business Model Canvas tools, local-AI workflows, AI incorporation into EA applic
 and capability-based planning. The principles guide implementation; they do
 not imply that every module has identical features or deployment requirements.
 
-### 16.1 Model as Data
+### 17.1 Model as Data
 
 BizDiag treats an ArchiMate model as structured information that can be queried
 and transformed, not only as a visual diagram. Its tools inspect model elements,
@@ -1586,7 +1618,7 @@ formats such as JSON/JSONL, CSV, or database records for SQL analysis and
 reporting. Generated findings and planning outputs can also be connected back
 to the model concepts they describe.
 
-### 16.2 Automation First
+### 17.2 Automation First
 
 Repeatable tasks—such as checking model relationships and metadata, validating
 planning inputs, calculating weighted assessments, generating views, and
@@ -1595,7 +1627,7 @@ steps makes the process more consistent and easier to repeat, while leaving
 interpretation, input quality, and remediation to the people responsible for
 the architecture.
 
-### 16.3 Open Architecture
+### 17.3 Open Architecture
 
 The suite builds on ArchiMate and Archi, with jArchi, Java, GraalJS, and 
 JavaScript supporting model automation and integration. Its components use
@@ -1604,7 +1636,7 @@ REST, and TCP—where appropriate, so architecture information can participate
 in different analysis and reporting workflows. The source is available for
 inspection and adaptation under the repository's license.
 
-### 16.4 Practical Intelligence
+### 17.4 Practical Intelligence
 
 Analysis is intended to produce actionable evidence, not an opaque declaration
 that an architecture is “good” or “bad.” For example, Business–IT Alignment
@@ -1613,7 +1645,7 @@ calculates results from explicit ratings, impacts, targets, and actions and
 shows them in generated views. Findings and calculated outputs remain bounded
 by their model evidence and input quality.
 
-### 16.5 Human-in-the-Loop
+### 17.5 Human-in-the-Loop
 
 Architects and stakeholders remain responsible for evaluating evidence,
 choosing strategy and ratings, validating goals and actions, and deciding what
@@ -1623,7 +1655,7 @@ practice. Optional local Ollama discovery can propose provisional Capability
 candidates with source evidence, but those candidates require architect
 review and do not supply maturity or strategic-impact assessments.
 
-### 16.6 Modular Design
+### 17.6 Modular Design
 
 BizDiag is organized as distinct tools rather than one mandatory,
 all-or-nothing workflow. Business–IT Alignment, ClientServer_DB,
@@ -1634,7 +1666,7 @@ separate stages supported by focused helper modules. This separation lets
 teams use relevant capabilities independently and combine them where a broader
 workflow is useful.
 
-### 16.7 Technology Independence
+### 17.7 Technology Independence
 
 Technology independence means that the implementation is inspectable and
 adaptable, and that architecture data can be exchanged with familiar tools and
@@ -1647,7 +1679,7 @@ platform-independent.
 
 ---
 
-## 17. Current Scope
+## 18. Current Scope
 
 BizDiag currently focuses on:
 
@@ -1667,7 +1699,7 @@ The project is actively evolving, and capabilities may change as additional tool
 
 ---
 
-## 18. Roadmap
+## 19. Roadmap
 
 Potential future development areas include:
 
@@ -1690,7 +1722,7 @@ The roadmap is subject to change based on technical development and practical re
 
 ---
 
-## 19. Contributing
+## 20. Contributing
 
 Contributions, suggestions, issue reports, and technical discussions are welcome.
 
@@ -1704,11 +1736,11 @@ For contribution guidelines, development conventions, and submission procedures,
 BizDiag is released under the **CeCILL-B Free Software License**. Contributors and users should observe the applicable 
 licensing, copyright, and attribution requirements described in the [LICENSE](LICENSE) file.
 
-For information on citing BizDiag in academic and professional work, see [Citing BizDiag](#20-citing-bizdiag).
+For information on citing BizDiag in academic and professional work, see [Citing BizDiag](#21-citing-bizdiag).
 
 ---
 
-## 20. Citing BizDiag
+## 21. Citing BizDiag
 
 BizDiag is released under the **CeCILL-B Free Software License**. If you incorporate BizDiag or portions of its source
 code into another software product or work, the applicable copyright, licensing, and attribution notices must be
@@ -1721,19 +1753,19 @@ attribution.
 The repository includes a `CITATION.cff` file containing the preferred citation metadata. GitHub's **Cite this repository**
 functionality can also be used to obtain the project's citation information.
 
-### 19.1 APA
+### 21.1 APA
 
 Pak, E. (2026). BizDiag: Research-Driven Enterprise Architecture Intelligence for Digital Strategy & Business Diagnostics [Computer software]. GitHub.
 
-### 19.2 MLA
+### 21.2 MLA
 
 Pak, Ebrahim. BizDiag: Research-Driven Enterprise Architecture Intelligence for Digital Strategy & Business Diagnostics. 2026. GitHub.
 
-### 19.3 Chicago
+### 21.3 Chicago
 
 Pak, Ebrahim. 2026. “BizDiag: Research-Driven Enterprise Architecture Intelligence for Digital Strategy & Business Diagnostics.” Software. GitHub.
 
-### 19.4 IEEE
+### 21.4 IEEE
 
 [1] E. Pak, “BizDiag: Research-Driven Enterprise Architecture Intelligence for Digital Strategy & Business Diagnostics,” version 1.0.0, software, 2026. [Online]. Available: https://github.com/ebrahimpak/BizDiag.
 
@@ -1743,7 +1775,7 @@ this document differs from the current `CITATION.cff`, please use the informatio
 
 ---
 
-## 21. License
+## 22. License
 
 Copyright © 2026 Ebrahim Pak
 
@@ -1781,7 +1813,7 @@ determining its suitability for their particular technical, operational, securit
 
 ---
 
-## 22. Project
+## 23. Project
 
 BizDiag  
 Intelligent Enterprise Architecture & Digital Strategy Automation
@@ -1793,7 +1825,7 @@ and related professional services.
 
 ---
 
-## 23. Related Documentation
+## 24. Related Documentation
 
 Detailed documentation for the major analysis modules:
 
@@ -1805,7 +1837,7 @@ Detailed documentation for the major analysis modules:
 
 ---
 
-## 24. Disclaimer
+## 25. Disclaimer
 
 BizDiag provides analytical, automation, and decision-support capabilities.
 
@@ -1816,7 +1848,7 @@ BizDiag does not replace professional Enterprise Architecture judgment or organi
 
 ---
 
-## 25. Author
+## 26. Author
 
 **Author:** Ebrahim Pak, BA, MA, MSc
 
@@ -1830,7 +1862,7 @@ BizDiag does not replace professional Enterprise Architecture judgment or organi
 
 ---
 
-## 26. References
+## 27. References
 
 [1] The Open Group, *ArchiMate® 3.2 Specification*, Berkshire, U.K., 2022,
      p. 183.
