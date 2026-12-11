@@ -19,6 +19,8 @@ is composed of modules that perform Enterprise Architecture automation, architec
 analysis, business model analysis, EA client/server application architecture blueprints, and digital strategy support.
 BizDiag™ is the open-source core of the open-core "BizDiag-Premium™".
 
+<p align="center"><img src="logo/img/bizdiag_gui.png" alt="BizDiag GUI entry point" width="100%"></p>
+
 ## II. BizDiag-Premium™
 
 BizDiag-Premium™ follows an open-core model, building upon the complete free and open-source BizDiag foundation
@@ -43,11 +45,11 @@ common, model-driven and automation-oriented environment, BizDiag-Premium aims t
 understanding their current enterprise landscape to identifying strategic opportunities, defining desired outcomes,
 planning transformation initiatives, and translating strategy into actionable architectural and organizational change.
 
-Moreover, BizDiag-Premium comprises a `Templates` subdirectory, whcih consists of EA models in ArchiMate format, 
-designed specifically utilizing modern EA modeling and development mythodologies and frameworks, each of whose templates 
-represent a practical EA modeling framework. The `Templates` folder will be constantly updated, and more ArchiMate 
-reference templates will be added to it, each demonstrating a modern enterprise architecture modeling and developments 
-framework and methodlogy.
+Moreover, BizDiag-Premium comprises a `ReferenceModels` subdirectory, whcih consists of EA models in ArchiMate format, 
+designed specifically utilizing modern EA modeling and development mythodologies and frameworks, each of whose reference 
+models represent a practical EA modeling framework. The `ReferenceModels` folder will be constantly updated, and more 
+ArchiMate reference Reference Models will be added to it, each demonstrating a modern enterprise architecture modeling 
+and developments framework and methodlogy.
 
 Both existing Premium modules and newly introduced capabilities will continue to receive updates, refinements, and
 functional enhancements as the suite evolves.
@@ -59,7 +61,8 @@ functional enhancements as the suite evolves.
 Representing a simulated electronics retail enterprise, Archielectro provides an integrated enterprise architecture 
 foundation for demonstrating, testing, and exploring BizDiag's automation and intelligence capabilities. Archielectro is 
 a fictitious reference enterprise designed to represent a realistic small-to-medium-sized online electronics retail 
-business.
+business. ArchiElectro reference model lives in the `ReferenceModels` directory of BizDiag-Premium. and is accessible 
+through the execuutable `BizDiag-Premium-GUI.ajs`.
 
 Although the enterprise, its identity, and its organizational representation are fictional, its business characteristics, 
 operational practices, processes, information structures, and architectural scenarios are grounded in actual business
@@ -97,8 +100,6 @@ plugins, the BizDiag automation suite, and proprietary BizDiag Industry Intellig
 environment. This approach simplifies deployment and setup, reduces the need for users to install and configure
 individual components, and provides a consistent working environment tailored to the organization's enterprise
 architecture and digital strategy needs.
-
-<p align="center"><img src="logo/img/bizdiag_gui.png" alt="BizDiag GUI entry point" width="100%"></p>
 
 BizDiag™ extracts data from EA models, and transforms ArchiMate® models into structured, analyzable data that can be 
 queried, transformed, enriched with AI, and used to support architecture analysis and strategic decision-making [1].
