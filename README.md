@@ -50,8 +50,24 @@ functional enhancements as the suite evolves.
 
 **Archielectro** is a reusable ArchiMate-based reference enterprise model included in **BizDiag-Premium**.
 
-Representing an online electronics retail enterprise, Archielectro provides an integrated enterprise architecture 
-foundation for demonstrating, testing, and exploring BizDiag's automation and intelligence capabilities.
+Representing a simulated electronics retail enterprise, Archielectro provides an integrated enterprise architecture 
+foundation for demonstrating, testing, and exploring BizDiag's automation and intelligence capabilities. Archielectro is 
+a fictitious reference enterprise designed to represent a realistic small-to-medium-sized online electronics retail 
+business.
+
+Although the enterprise, its identity, and its organizational representation are fictional, its business characteristics, 
+operational practices, processes, information structures, and architectural scenarios are grounded in actual business
+observations and real-world data.
+
+The model is constructed to reflect plausible business operations and organizational circumstances rather than an 
+entirely hypothetical or purely illustrative scenario. Certain details have been adapted, generalized, or simulated to 
+create a coherent and reusable reference enterprise while avoiding the representation of any specific real-world 
+organization.
+
+The reference model is intended for demonstration, experimentation, testing, and as a foundation for exploring 
+BizDiag-Premium capabilities. It should not be interpreted as the architecture or operational representation of an 
+existing company, but the Capability-based planning architecture, leveraged in its development, could be utilized as a 
+real-life SMS enterprise architecture development, based on its business capabilities.
 
 The reference model supports multiple areas of enterprise architecture and digital strategy, including:
 
@@ -61,9 +77,12 @@ The reference model supports multiple areas of enterprise architecture and digit
 - Architecture intelligence and automated architectural insights thru BCPEA methodology.
 - Capability-based enterprise transformation planning and roadmap development.
 
-Unlike isolated demonstration diagrams, Archielectro is structured as an integrated ArchiMate model. Its business, application, and technology architecture elements provide a reusable foundation for multiple BizDiag-Premium modules and future industry-specific intelligence capabilities.
+Unlike isolated demonstration diagrams, Archielectro is structured as an integrated ArchiMate model. Its business, 
+application, and technology architecture elements provide a reusable foundation for multiple BizDiag-Premium modules and 
+future industry-specific intelligence capabilities.
 
-**Availability:** Archielectro is included in the private **BizDiag-Premium** repository and is distributed under its Commercial Proprietary License. It is not part of the public BizDiag distribution.
+**Availability:** Archielectro is included in the private **BizDiag-Premium** repository and is distributed under its 
+Commercial Proprietary License. It is not part of the public BizDiag distribution.
 
 **An Integrated, Ready-to-Use Environment:** BizDiag-Premium can also be delivered as an all-in-one, pre-packaged
 distribution built upon Archi. Taking advantage of Archi's extensible and customizable packaging capabilities, this
