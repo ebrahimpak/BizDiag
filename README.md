@@ -33,26 +33,23 @@ core, complemented by functionality and modules developed specifically for its c
 <p align="center"><img src="logo/img/bizdiag-premium_gui.png" alt="BizDiag GUI entry point" width="100%"></p>
 
 Some modules share the same name across both editions but provide different levels of functionality. For instance, the
-Capability_Based_Planning module in BizDiag-Premium extends the capabilities of its open-source counterpart by
+`Capability_Based_Planning` module in BizDiag-Premium extends the capabilities of its open-source counterpart by
 automatically generating Excel-based data-entry files. These files provide users with a convenient, consolidated
 interface for supplying the enterprise information required by the planning process, relieving them of much of the
 cumbersome manual data-entry work within Archi, enabling them to leverage Excel's ease of use amd rapid data-entry
 features. The collected information can then be processed by the module's automation scripts to populate the
-corresponding ArchiMate model elements and generate the required architectural views programmatically.
+corresponding ArchiMate model elements and generate the required to-be architectural views programmatically.
 
 Beyond extending existing modules, BizDiag-Premium is intended to evolve into a broader digital strategy automation
 suite. New modules will progressively expand its scope beyond enterprise architecture automation, addressing
 complementary areas of digital strategy, strategic analysis, planning, and transformation. The intention is to provide
-organizations with an increasingly integrated set of tools that connects enterprise architecture insights with strategic
-decision-making and the practical planning of digital initiatives. By bringing these capabilities together within a
-common, model-driven and automation-oriented environment, BizDiag-Premium aims to help organizations move from
-understanding their current enterprise landscape to identifying strategic opportunities, defining desired outcomes,
-planning transformation initiatives, and translating strategy into actionable architectural and organizational change.
+organizations with an increasingly integrated set of frameworks and methodologies that connect enterprise architecture 
+insights with strategic decision-making and the practical planning of digital initiatives.
 
 Both existing Premium modules and newly introduced capabilities will continue to receive updates, refinements, and
 functional enhancements as the suite evolves.
 
-### Reference Enterprise Models
+### II.i Reference Enterprise Models
 
 In addition to the enhanced modules, BizDiag-Premium comprises a `ReferenceModels` subdirectory, which consists of EA 
 models in ArchiMate format, designed specifically utilizing modern EA modeling and development mythodologies and 
@@ -61,16 +58,16 @@ will be constantly updated, and more ArchiMate reference Reference Models will b
 modern enterprise architecture modeling and developments framework and methodlogy. BizDiag-Premium users will receive 
 all the new added reference enterprise models, regardless of the time of their payment.
 
-“BizDiag-Premium™” is an umbrella product with high-end EA applications for specific industries. However, its core 
-selling point, other than its indutry-tested reasearch-dirven modules, is the inclusion of a wide variety of Enterprise 
-rchitecture Frameworks and methodologies. For instance, `Archielectro` is a real-world reference enterprise model, 
-designed based on CBPEA, leveraging all the aspects of Capability-based planning enterprise architecture modeling. 
-Archielectro could be dovetailed with BizDiag-Premium's `Capability_Based_Planning` script module, in s atraightforward 
-manner, providing enterprise architects, stakeholders, and digital strategists with a practical reference for exploring, 
-demonstrating, and applying capability-based planning within an enterprise. This is also true for other included 
-reference enterprise models.
+“BizDiag-Premium™” is an umbrella product with high-end EA applications for specific EA modeling frameworks and 
+methodologies. However, its core selling point, other than its indutry-tested ***enhanced*** reasearch-dirven modules, 
+is the inclusion of a wide variety of Enterprise architecture frameworks and methodologies. For instance, `Archielectro` 
+is a real-world reference enterprise model, designed based on CBPEA, leveraging all the aspects of Capability-based 
+planning enterprise architecture modeling, applied on an electronics components online retailer. Archielectro reference 
+model could be dovetailed with BizDiag-Premium's`Capability_Based_Planning` script module, in s atraightforward manner, 
+providing enterprise architects, stakeholders, and digital strategists with a practical reference for exploring, 
+demonstrating, and applying capability-based planning within an enterprise.
 
-#### Archielectro — CBPEA Reference Enterprise Model
+#### II.i.a Archielectro — CBPEA Reference Enterprise Model
 
 **Archielectro** is a reusable ArchiMate-based reference enterprise model included in **BizDiag-Premium**.
 
@@ -94,28 +91,12 @@ BizDiag-Premium capabilities. It should not be interpreted as the architecture o
 existing company, but the Capability-based planning architecture, leveraged in its development, could be utilized as a 
 real-life SMS enterprise architecture development, based on its business capabilities.
 
-The reference model supports multiple areas of enterprise architecture and digital strategy, including:
-
-- Capability-Based Planning and capability assessment.
-- Application of Cross-layer ArchiMate-Business Model Canvas notation.
-- Strategic analysis and digital strategy formulation.
-- Architecture intelligence and automated architectural insights thru BCPEA methodology.
-- Capability-based enterprise transformation planning and roadmap development.
-
 Unlike isolated demonstration diagrams, Archielectro is structured as an integrated ArchiMate model. Its business, 
 application, and technology architecture elements provide a reusable foundation for multiple BizDiag-Premium modules and 
 future industry-specific intelligence capabilities.
 
 **Availability:** Archielectro is included in the private **BizDiag-Premium** repository and is distributed under its 
 Commercial Proprietary License. It is not part of the public BizDiag distribution.
-
-**An Integrated, Ready-to-Use Environment:** BizDiag-Premium can also be delivered as an all-in-one, pre-packaged
-distribution built upon Archi. Taking advantage of Archi's extensible and customizable packaging capabilities, this
-distribution brings together Archi, jArchi, coArchi2, a customized splash screen, selected third-party and custom
-plugins, the BizDiag automation suite, and proprietary BizDiag Industry Intelligence modules in a unified, ready-to-use
-environment. This approach simplifies deployment and setup, reduces the need for users to install and configure
-individual components, and provides a consistent working environment tailored to the organization's enterprise
-architecture and digital strategy needs.
 
 BizDiag™ extracts data from EA models, and transforms ArchiMate® models into structured, analyzable data that can be 
 queried, transformed, enriched with AI, and used to support architecture analysis and strategic decision-making [1].
@@ -1546,7 +1527,9 @@ integrations, and transformation workflows that address their operational contex
 
 ---
 
-## 13. Installation
+## 13. Installation & Running
+
+### 13.1 Installation
 
 BizDiag consists of multiple components, and installation depends on the specific component being used.
 
@@ -1567,12 +1550,30 @@ distinct nested tab for each of the five client/server modules and its setup and
 access the GUI-based applications and client/server guidance without browsing through BizDiag's directories and 
 subdirectories.
 
-### Central module launcher
+### 13.2 Running
 
-Run `BizDiag-GUI.ajs` from Archi's jArchi Scripts Manager to open the six-tab BizDiag launcher. Five tabs launch
-existing BizDiag entry scripts; the `ClientServer_DB` tab contains a distinct nested tab for each of its five
-submodules. Open an ArchiMate model before running module actions. External servers and command-line applications
+#### 13.2.1 Central module launcher
+
+For **BizDiag**, run `BizDiag-GUI.ajs` from Archi's jArchi Scripts Manager to open the six-tab BizDiag launcher. Five 
+tabs launch existing BizDiag entry scripts; the `ClientServer_DB` tab contains a distinct nested tab for each of its 
+five submodules. Open an ArchiMate model before running module actions. External servers and command-line applications
 must still be started separately as described in the relevant sub-tab.
+
+For **BizDiag-Premium**, run `BizDiag-Premium-GUI.ajs` from Archi's jArchi Scripts Manager to open the seven-tab 
+BizDiag-Premium launcher. Five tabs launch existing BizDiag entry scripts; the `ClientServer_DB` tab contains a distinct
+nested tab for each of its five submodules. You can Open an ArchiMate model before running module actions. External 
+servers and command-line applications must still be started separately as described in the relevant sub-tab. The seventh 
+tab contains nested Reference Enterprise Models. You can access each of the reference enterprise models, directly from 
+its corresponding tab, nested within Reference Enterprise Models tab. You can read the documentation of each reference 
+enterprise model right in the GUI.
+
+**An Integrated, Ready-to-Use Environment:** BizDiag-Premium can also be delivered as an all-in-one, pre-packaged
+distribution built upon Archi. Taking advantage of Archi's extensible and customizable packaging capabilities, this
+distribution brings together Archi, jArchi, coArchi2, a customized splash screen, selected third-party and custom
+plugins, the BizDiag automation suite, and proprietary BizDiag Industry Intelligence modules in a unified, ready-to-use
+environment. This approach simplifies deployment and setup, reduces the need for users to install and configure
+individual components, and provides a consistent working environment tailored to the organization's enterprise
+architecture and digital strategy needs.
 
 > **NOTE** For an all-in-one pre-packaged version of __`{Archi + jArchi + coArchi2 + custom splash screen + other custom plugins + BizDiag + custom BizDiag Industry Intelligence modules}`__,
 > please [contact me](mailto:ebrahimpak@mailfence.com), and I will provide you with the terms and conditions for obtaining the downloadable custom package.
