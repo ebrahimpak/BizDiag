@@ -10,14 +10,45 @@
   <img src="logo/BizDiag_Logo.png" alt="BizDiag Logo" width="300">
 </p>
 
-BizDiag™ is an open-source software suite that transforms ArchiMate® models into structured, analyzable data to support 
-Enterprise Architecture (EA) intelligence, Business–IT alignment analysis, Business Model Canvas (BMC) synthesis, 
+BizDiag™ is an open-source software suite that transforms ArchiMate® models into structured, analyzable data to support
+Enterprise Architecture (EA) intelligence, Business–IT alignment analysis, Business Model Canvas (BMC) synthesis,
 Intelligent EA Architecture Blueprint, Capability-Based Planning, and AI-infused architecture documentation. BizDiag™
 is composed of modules that perform Enterprise Architecture automation, architecture intelligence, Business–IT alignment
 analysis, business model analysis, EA client/server application architecture blueprints, and digital strategy support.
-BizDiag™ is the open-source core of the open-core "BizDiag Industry Intelligence™". “BizDiag Industry Intelligence™” is 
-an umbrella product with high-end EA applications for specific industries, e.g., “BizDiag Tourism Intelligence™”, 
-“BizDiag Manufacturing Intelligence™”, and “BizDiag Banking Intelligence™”.
+BizDiag™ is the open-source core of the open-core "BizDiag-Premium™".
+
+BizDiag-Premium™ follows an open-core model, building upon the complete free and open-source BizDiag foundation
+(this repository) while incorporating additional proprietary scripts, enhanced modules, and new digital strategy
+capabilities. The Premium edition is not a separate or reduced product; it encompasses the full BizDiag open-source
+core, complemented by functionality and modules developed specifically for its commercial offering.
+
+Some modules share the same name across both editions but provide different levels of functionality. For instance, the
+Capability_Based_Planning module in BizDiag-Premium extends the capabilities of its open-source counterpart by
+automatically generating Excel-based data-entry files. These files provide users with a convenient, consolidated
+interface for supplying the enterprise information required by the planning process, relieving them of much of the
+cumbersome manual data-entry work within Archi, enabling them to leverage Excel's ease of use amd rapid data-entry
+features. The collected information can then be processed by the module's automation scripts to populate the
+corresponding ArchiMate model elements and generate the required architectural views programmatically.
+
+Beyond extending existing modules, BizDiag-Premium is intended to evolve into a broader digital strategy automation
+suite. New modules will progressively expand its scope beyond enterprise architecture automation, addressing
+complementary areas of digital strategy, strategic analysis, planning, and transformation. The intention is to provide
+organizations with an increasingly integrated set of tools that connects enterprise architecture insights with strategic
+decision-making and the practical planning of digital initiatives. By bringing these capabilities together within a
+common, model-driven and automation-oriented environment, BizDiag-Premium aims to help organizations move from
+understanding their current enterprise landscape to identifying strategic opportunities, defining desired outcomes,
+planning transformation initiatives, and translating strategy into actionable architectural and organizational change.
+
+Both existing Premium modules and newly introduced capabilities will continue to receive updates, refinements, and
+functional enhancements as the suite evolves.
+
+**An Integrated, Ready-to-Use Environment:** BizDiag-Premium can also be delivered as an all-in-one, pre-packaged
+distribution built upon Archi. Taking advantage of Archi's extensible and customizable packaging capabilities, this
+distribution brings together Archi, jArchi, coArchi2, a customized splash screen, selected third-party and custom
+plugins, the BizDiag automation suite, and proprietary BizDiag Industry Intelligence modules in a unified, ready-to-use
+environment. This approach simplifies deployment and setup, reduces the need for users to install and configure
+individual components, and provides a consistent working environment tailored to the organization's enterprise
+architecture and digital strategy needs.
 
 <p align="center"><img src="logo/img/bizdiag_gui.png" alt="BizDiag GUI entry point" width="100%"></p>
 
