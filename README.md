@@ -30,6 +30,8 @@ BizDiag-Premium™ follows an open-core model, building upon the complete free a
 capabilities. The Premium edition is not a separate or reduced product; it encompasses the full BizDiag open-source
 core, complemented by functionality and modules developed specifically for its commercial offering.
 
+<p align="center"><img src="logo/img/bizdiag-premium_gui.png" alt="BizDiag GUI entry point" width="100%"></p>
+
 Some modules share the same name across both editions but provide different levels of functionality. For instance, the
 Capability_Based_Planning module in BizDiag-Premium extends the capabilities of its open-source counterpart by
 automatically generating Excel-based data-entry files. These files provide users with a convenient, consolidated
@@ -59,13 +61,14 @@ will be constantly updated, and more ArchiMate reference Reference Models will b
 modern enterprise architecture modeling and developments framework and methodlogy. BizDiag-Premium users will receive 
 all the new added reference enterprise models, regardless of the time of their payment.
 
-BizDiag-Premium's growing library of Reference Enterprise Models are realistic, real-world enterprise architecture 
-models grounded in actual business practices and operational scenarios. Designed as reusable foundations for 
-demonstration, experimentation, analysis, and strategic planning, these models provide integrated ArchiMate 
-representations of enterprises across different industries. The library currently includes Archielectro, an online 
-electronics retail CBPEA reference enterprise, with additional industry-specific reference models planned for future 
-releases, and also Enterprise Rrchitecture Framework Intelligence, for automating the EA modeling under frameworks other 
-than CBPEA.
+“BizDiag-Premium™” is an umbrella product with high-end EA applications for specific industries. However, its core 
+selling point, other than its indutry-tested reasearch-dirven modules, is the inclusion of a wide variety of Enterprise 
+rchitecture Frameworks and methodologies. For instance, `Archielectro` is a real-world reference enterprise model, 
+designed based on CBPEA, leveraging all the aspects of Capability-based planning enterprise architecture modeling. 
+Archielectro could be dovetailed with BizDiag-Premium's `Capability_Based_Planning` script module, in s atraightforward 
+manner, providing enterprise architects, stakeholders, and digital strategists with a practical reference for exploring, 
+demonstrating, and applying capability-based planning within an enterprise. This is also true for other included 
+reference enterprise models.
 
 #### Archielectro — CBPEA Reference Enterprise Model
 
