@@ -43,10 +43,16 @@ common, model-driven and automation-oriented environment, BizDiag-Premium aims t
 understanding their current enterprise landscape to identifying strategic opportunities, defining desired outcomes,
 planning transformation initiatives, and translating strategy into actionable architectural and organizational change.
 
+Moreover, BizDiag-Premium comprises a `Templates` subdirectory, whcih consists of EA models in ArchiMate format, 
+designed specifically utilizing modern EA modeling and development mythodologies and frameworks, each of whose templates 
+represent a practical EA modeling framework. The `Templates` folder will be constantly updated, and more ArchiMate 
+reference templates will be added to it, each demonstrating a modern enterprise architecture modeling and developments 
+framework and methodlogy.
+
 Both existing Premium modules and newly introduced capabilities will continue to receive updates, refinements, and
 functional enhancements as the suite evolves.
 
-### Archielectro — Reference Enterprise Model
+### Archielectro — CBPEA Reference Enterprise Model
 
 **Archielectro** is a reusable ArchiMate-based reference enterprise model included in **BizDiag-Premium**.
 
