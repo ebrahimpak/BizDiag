@@ -10,12 +10,16 @@
   <img src="logo/BizDiag_Logo.png" alt="BizDiag Logo" width="300">
 </p>
 
+## I. BizDiag™
+
 BizDiag™ is an open-source software suite that transforms ArchiMate® models into structured, analyzable data to support
 Enterprise Architecture (EA) intelligence, Business–IT alignment analysis, Business Model Canvas (BMC) synthesis,
 Intelligent EA Architecture Blueprint, Capability-Based Planning, and AI-infused architecture documentation. BizDiag™
 is composed of modules that perform Enterprise Architecture automation, architecture intelligence, Business–IT alignment
 analysis, business model analysis, EA client/server application architecture blueprints, and digital strategy support.
 BizDiag™ is the open-source core of the open-core "BizDiag-Premium™".
+
+## II. BizDiag-Premium™
 
 BizDiag-Premium™ follows an open-core model, building upon the complete free and open-source BizDiag foundation
 (this repository) while incorporating additional proprietary scripts, enhanced modules, and new digital strategy
@@ -41,6 +45,25 @@ planning transformation initiatives, and translating strategy into actionable ar
 
 Both existing Premium modules and newly introduced capabilities will continue to receive updates, refinements, and
 functional enhancements as the suite evolves.
+
+### Archielectro — Reference Enterprise Model
+
+**Archielectro** is a reusable ArchiMate-based reference enterprise model included in **BizDiag-Premium**.
+
+Representing an online electronics retail enterprise, Archielectro provides an integrated enterprise architecture 
+foundation for demonstrating, testing, and exploring BizDiag's automation and intelligence capabilities.
+
+The reference model supports multiple areas of enterprise architecture and digital strategy, including:
+
+- Capability-Based Planning and capability assessment.
+- Application of Cross-layer ArchiMate-Business Model Canvas notation.
+- Strategic analysis and digital strategy formulation.
+- Architecture intelligence and automated architectural insights thru BCPEA methodology.
+- Capability-based enterprise transformation planning and roadmap development.
+
+Unlike isolated demonstration diagrams, Archielectro is structured as an integrated ArchiMate model. Its business, application, and technology architecture elements provide a reusable foundation for multiple BizDiag-Premium modules and future industry-specific intelligence capabilities.
+
+**Availability:** Archielectro is included in the private **BizDiag-Premium** repository and is distributed under its Commercial Proprietary License. It is not part of the public BizDiag distribution.
 
 **An Integrated, Ready-to-Use Environment:** BizDiag-Premium can also be delivered as an all-in-one, pre-packaged
 distribution built upon Archi. Taking advantage of Archi's extensible and customizable packaging capabilities, this
