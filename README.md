@@ -21,6 +21,8 @@ BizDiag™ is the open-source core of the open-core "BizDiag-Premium™".
 
 <p align="center"><img src="logo/img/bizdiag_gui.png" alt="BizDiag GUI entry point" width="100%"></p>
 
+---
+
 ## II. BizDiag-Premium™
 
 BizDiag-Premium™ follows an open-core model, building upon the complete free and open-source BizDiag foundation
@@ -45,16 +47,27 @@ common, model-driven and automation-oriented environment, BizDiag-Premium aims t
 understanding their current enterprise landscape to identifying strategic opportunities, defining desired outcomes,
 planning transformation initiatives, and translating strategy into actionable architectural and organizational change.
 
-Moreover, BizDiag-Premium comprises a `ReferenceModels` subdirectory, whcih consists of EA models in ArchiMate format, 
-designed specifically utilizing modern EA modeling and development mythodologies and frameworks, each of whose reference 
-models represent a practical EA modeling framework. The `ReferenceModels` folder will be constantly updated, and more 
-ArchiMate reference Reference Models will be added to it, each demonstrating a modern enterprise architecture modeling 
-and developments framework and methodlogy.
-
 Both existing Premium modules and newly introduced capabilities will continue to receive updates, refinements, and
 functional enhancements as the suite evolves.
 
-### Archielectro — CBPEA Reference Enterprise Model
+### Reference Enterprise Models
+
+In addition to the enhanced modules, BizDiag-Premium comprises a `ReferenceModels` subdirectory, which consists of EA 
+models in ArchiMate format, designed specifically utilizing modern EA modeling and development mythodologies and 
+frameworks, each of whose reference models represent a practical EA modeling framework. The `ReferenceModels` folder 
+will be constantly updated, and more ArchiMate reference Reference Models will be added to it, each demonstrating a 
+modern enterprise architecture modeling and developments framework and methodlogy. BizDiag-Premium users will receive 
+all the new added reference enterprise models, regardless of the time of their payment.
+
+BizDiag-Premium's growing library of Reference Enterprise Models are realistic, real-world enterprise architecture 
+models grounded in actual business practices and operational scenarios. Designed as reusable foundations for 
+demonstration, experimentation, analysis, and strategic planning, these models provide integrated ArchiMate 
+representations of enterprises across different industries. The library currently includes Archielectro, an online 
+electronics retail CBPEA reference enterprise, with additional industry-specific reference models planned for future 
+releases, and also Enterprise Rrchitecture Framework Intelligence, for automating the EA modeling under frameworks other 
+than CBPEA.
+
+#### Archielectro — CBPEA Reference Enterprise Model
 
 **Archielectro** is a reusable ArchiMate-based reference enterprise model included in **BizDiag-Premium**.
 
