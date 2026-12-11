@@ -21,6 +21,16 @@ BizDiag™ is the open-source core of the open-core "BizDiag-Premium™".
 
 <p align="center"><img src="logo/img/bizdiag_gui.png" alt="BizDiag GUI entry point" width="100%"></p>
 
+BizDiag™ extracts data from EA models, and transforms ArchiMate® models into structured, analyzable data that can be
+queried, transformed, enriched with AI, and used to support architecture analysis and strategic decision-making [1].
+Its decision-support role also relates to research on decision-support frameworks for collaborative networks [2].
+
+A central principle of BizDiag™ is to make Enterprise Architecture information programmable. This makes it possible to
+develop reusable automation around Enterprise Architecture models. Built around ArchiMate®, Archi, jArchi, GraalVM®,
+GraalJS®, Java®, JavaScript®, databases, and AI integration, BizDiag brings software automation into the Enterprise
+Architecture workflow. An Enterprise Architecture model should not merely describe an organization. It should be usable
+as structured data for analysis, automation, decision support, and strategy.
+
 ---
 
 ## II. BizDiag-Premium™
@@ -45,9 +55,6 @@ suite. New modules will progressively expand its scope beyond enterprise archite
 complementary areas of digital strategy, strategic analysis, planning, and transformation. The intention is to provide
 organizations with an increasingly integrated set of frameworks and methodologies that connect enterprise architecture 
 insights with strategic decision-making and the practical planning of digital initiatives.
-
-Both existing Premium modules and newly introduced capabilities will continue to receive updates, refinements, and
-functional enhancements as the suite evolves.
 
 ### II.i Reference Enterprise Models
 
@@ -97,16 +104,6 @@ future industry-specific intelligence capabilities.
 
 **Availability:** Archielectro is included in the private **BizDiag-Premium** repository and is distributed under its 
 Commercial Proprietary License. It is not part of the public BizDiag distribution.
-
-BizDiag™ extracts data from EA models, and transforms ArchiMate® models into structured, analyzable data that can be 
-queried, transformed, enriched with AI, and used to support architecture analysis and strategic decision-making [1].
-Its decision-support role also relates to research on decision-support frameworks for collaborative networks [2].
-
-A central principle of BizDiag™ is to make Enterprise Architecture information programmable. This makes it possible to
-develop reusable automation around Enterprise Architecture models. Built around ArchiMate®, Archi, jArchi, GraalVM®, 
-GraalJS®, Java®, JavaScript®, databases, and AI integration, BizDiag brings software automation into the Enterprise 
-Architecture workflow. An Enterprise Architecture model should not merely describe an organization. It should be usable 
-as structured data for analysis, automation, decision support, and strategy.
 
 ---
 
