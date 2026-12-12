@@ -65,6 +65,8 @@ will be constantly updated, and more ArchiMate reference Reference Models will b
 modern enterprise architecture modeling and developments framework and methodlogy. BizDiag-Premium users will receive 
 all the new added reference enterprise models, regardless of the time of their payment.
 
+<p align="center"><img src="images/Archielectro.png" alt="Archielectro Reference Enterprise Model, Capability-Based Planning" width="100%"></p>
+
 “BizDiag-Premium™” is an umbrella product with high-end EA applications for specific EA modeling frameworks and 
 methodologies. However, its core selling point, other than its indutry-tested ***enhanced*** reasearch-dirven modules, 
 is the inclusion of a wide variety of Enterprise architecture frameworks and methodologies. For instance, `Archielectro` 
