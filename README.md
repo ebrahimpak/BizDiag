@@ -19,7 +19,7 @@ is composed of modules that perform Enterprise Architecture automation, architec
 analysis, business model analysis, EA client/server application architecture blueprints, and digital strategy support.
 BizDiag™ is the open-source core of the open-core "BizDiag-Premium™".
 
-<p align="center"><img src="logo/img/bizdiag_gui.png" alt="BizDiag GUI entry point" width="100%"></p>
+<p align="center"><img src="images/bizdiag_gui.png" alt="BizDiag GUI entry point" width="100%"></p>
 
 BizDiag™ extracts data from EA models, and transforms ArchiMate® models into structured, analyzable data that can be
 queried, transformed, enriched with AI, and used to support architecture analysis and strategic decision-making [1].
@@ -40,7 +40,7 @@ BizDiag-Premium™ follows an open-core model, building upon the complete free a
 capabilities. The Premium edition is not a separate or reduced product; it encompasses the full BizDiag open-source
 core, complemented by functionality and modules developed specifically for its commercial offering.
 
-<p align="center"><img src="logo/img/bizdiag-premium_gui.png" alt="BizDiag GUI entry point" width="100%"></p>
+<p align="center"><img src="images/bizdiag-premium_gui.png" alt="BizDiag GUI entry point" width="100%"></p>
 
 Some modules share the same name across both editions but provide different levels of functionality. For instance, the
 `Capability_Based_Planning` module in BizDiag-Premium extends the capabilities of its open-source counterpart by
@@ -387,7 +387,7 @@ contribute to organizational objectives.
       <strong>Unit 03 – Business Model Intelligence: BizModelCanvas Suite</strong>
       <br><br>
       <a href="https://www.youtube.com/watch?v=ZQY8F2PGBE8">
-        <img src="logo/img/JCodices_Unit03.png"
+        <img src="images/JCodices_Unit03.png"
              alt="Unit 03 – Business Model Intelligence: BizModelCanvas Suite" width="180">
       </a>
     </td>
@@ -407,7 +407,7 @@ Explore more content on the [JCodices YouTube channel](https://www.youtube.com/@
 <a id="business-it-alignment"></a>
 ### 4.1 **Business_IT_Alignment**
 
-<p align="center"><img src="logo/img/Business_IT_Alignment.png" alt="Business-IT Alignment module" width="100%"></p>
+<p align="center"><img src="images/Business_IT_Alignment.png" alt="Business-IT Alignment module" width="100%"></p>
 
 > **Detailed documentation:** [Business-IT Alignment and Misalignment Detection](Business_IT_Alignment/BUSINESS-IT_ALIGNMENT_DOCUMENTATION.md)
 
@@ -526,7 +526,7 @@ integrating enterprise architecture data into other software applications. By cl
 
 <a id="clientserver-db-log"></a>
 #### 4.2.1 DB_Log
-<p align="center"><img src="logo/img/DB_Log.png" alt="DB_Log [JDBCLog] module" width="100%"></p>
+<p align="center"><img src="images/DB_Log.png" alt="DB_Log [JDBCLog] module" width="100%"></p>
 
 ```
 DB_Log/
@@ -687,7 +687,7 @@ examples illustrate client/server integration patterns for enterprise applicatio
 <a id="uml-module"></a>
 ### 4.3 UML Module
 
-<p align="center"><img src="logo/img/uml_1.png" alt="UML module" width="100%"></p>
+<p align="center"><img src="images/uml_1.png" alt="UML module" width="100%"></p>
 
 > **Detailed documentation:** [UML-Inspired View Module](UML/UML_MODULE_DOCUMENTATION.md)
 
@@ -713,7 +713,7 @@ developer can apply the profile on an existing model, even if the developer is i
 can use the other extension, ArchiMate. Archi, by contrast, does not natively support UML and is not designed to provide 
 UML modeling through its plug-in ecosystem [19, 25].
 
-<p align="center"><img src="logo/img/uml_2.png" alt="ArchiMate to UML-like notation module" width="100%"></p>
+<p align="center"><img src="images/uml_2.png" alt="ArchiMate to UML-like notation module" width="100%"></p>
 
 As it is evident from the above two figures, the conversion of the ArchiMate view into the UML-like view can help
 analysts examine the same enterprise architecture from different perspectives. For example, business processes,
@@ -751,7 +751,7 @@ AI-suggested semantic annotations.
 <a id="docmaker-module"></a>
 ### 4.4 DocMaker Module
 
-<p align="center"><img src="logo/img/DocMaker.png" alt="DocMaker module" width="100%"></p>
+<p align="center"><img src="images/DocMaker.png" alt="DocMaker module" width="100%"></p>
 
 > **Detailed documentation:** [DocMaker Module](DocMaker/DOCMAKER_DOCUMENTATION.md)
 
@@ -976,7 +976,7 @@ requirements.
 
 ## 4.5 Capability-Based Planning
 
-<p align="center"><img src="logo/img/Capability_Based_Planning.png" alt="Capability-Based Planning module" width="100%"></p>
+<p align="center"><img src="images/Capability_Based_Planning.png" alt="Capability-Based Planning module" width="100%"></p>
 
 > **Detailed documentation:** [Capability-Based Planning (CBP) Suite](Capability_Based_Planning/CBP_SUITE_DOCUMENTATION.md)
 
@@ -1118,7 +1118,7 @@ for valid target states.
 7. **Design the change portfolio:** group actions into projects by increment and project name, then order projects by
 declared priority.
 
-<p align="center"><img src="logo/img/Capability_Based_Planning_2.png" alt="Capability-Based Planning maturity and target roadmap" width="100%"></p>
+<p align="center"><img src="images/Capability_Based_Planning_2.png" alt="Capability-Based Planning maturity and target roadmap" width="100%"></p>
 
 The article's moves are an architecture-and-planning method. The script operationalizes the parts that can be represented
 as explicit model inputs and repeatable checks. It cannot replace the human analysis that creates and governs those
@@ -1165,7 +1165,7 @@ three provisional candidates. All candidates require architect review.
 <a id="bizmodelcanvas"></a>
 ### 4.6 **BizModelCanvas**
 
-<p align="center"><img src="logo/img/BizModelCanvas.png" alt="BizModelCanvas module" width="100%"></p>
+<p align="center"><img src="images/BizModelCanvas.png" alt="BizModelCanvas module" width="100%"></p>
 
 > **Detailed documentation:** [BizModelCanvas Module](BizModelCanvas/BIZMODELCANVAS_DOCUMENTATION.md)
 

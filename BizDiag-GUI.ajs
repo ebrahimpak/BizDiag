@@ -710,7 +710,7 @@ console.show();
         sidebar.setLayoutData(sidebarData);
 
         // Keep the original file-backed SWT image; the Canvas paint handler scales only for display.
-        const logoFile = new File(rootDirectory, "logo\\BizDiag_Logo.png");
+        const logoFile = new File(rootDirectory, "images\\BizDiag_Logo.png");
         logoImage = new Image(display, logoFile.getAbsolutePath());
 
         // DOUBLE_BUFFERED reduces flicker while this custom-painted logo canvas is redrawn.
