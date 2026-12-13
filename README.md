@@ -61,18 +61,18 @@ insights with strategic decision-making and the practical planning of digital in
 In addition to the enhanced modules, BizDiag-Premium comprises a `ReferenceModels` subdirectory, which consists of EA 
 models in ArchiMate format, designed specifically utilizing modern EA modeling and development mythodologies and 
 frameworks, each of whose reference models represent a practical EA modeling framework. The `ReferenceModels` folder 
-will be constantly updated, and more ArchiMate reference Reference Models will be added to it, each demonstrating a 
-modern enterprise architecture modeling and developments framework and methodlogy. BizDiag-Premium users will receive 
+will be constantly updated, and more ArchiMate Reference Models will be added to it, each demonstrating a 
+modern enterprise architecture modeling and developments framework and methodology. BizDiag-Premium users will receive 
 all the new added reference enterprise models, regardless of the time of their payment.
 
 <p align="center"><img src="images/Archielectro.png" alt="Archielectro Reference Enterprise Model, Capability-Based Planning" width="100%"></p>
 
 “BizDiag-Premium™” is an umbrella product with high-end EA applications for specific EA modeling frameworks and 
-methodologies. However, its core selling point, other than its indutry-tested ***enhanced*** reasearch-dirven modules, 
+methodologies. However, its core selling point, other than its industry-tested ***enhanced*** reasearch-dirven modules, 
 is the inclusion of a wide variety of Enterprise architecture frameworks and methodologies. For instance, `Archielectro` 
 is a real-world reference enterprise model, designed based on CBPEA, leveraging all the aspects of Capability-based 
 planning enterprise architecture modeling, applied on an electronics components online retailer. Archielectro reference 
-model could be dovetailed with BizDiag-Premium's`Capability_Based_Planning` script module, in s atraightforward manner, 
+model could be dovetailed with BizDiag-Premium's`Capability_Based_Planning` script module, in s straightforward manner, 
 providing enterprise architects, stakeholders, and digital strategists with a practical reference for exploring, 
 demonstrating, and applying capability-based planning within an enterprise.
 
@@ -84,7 +84,7 @@ Representing a simulated electronics retail enterprise, Archielectro provides an
 foundation for demonstrating, testing, and exploring BizDiag's automation and intelligence capabilities. Archielectro is 
 a fictitious reference enterprise designed to represent a realistic small-to-medium-sized online electronics retail 
 business. ArchiElectro reference model lives in the `ReferenceModels` directory of BizDiag-Premium. and is accessible 
-through the execuutable `BizDiag-Premium-GUI.ajs`.
+through the executable `BizDiag-Premium-GUI.ajs`.
 
 Although the enterprise, its identity, and its organizational representation are fictional, its business characteristics, 
 operational practices, processes, information structures, and architectural scenarios are grounded in actual business
@@ -107,7 +107,7 @@ future industry-specific intelligence capabilities.
 **Availability:** Archielectro is included in the private **BizDiag-Premium** repository and is distributed under its 
 Commercial Proprietary License. It is not part of the public BizDiag distribution.
 
-### II.ii EA6 Cube Framework
+### II.ii EA6 — Cube Framework
 
 BizDiag-Premium also introduces the **EA6 Cube Framework**, a proprietary Enterprise Architecture framework module
 developed for a structured, multidimensional view of EA practice. The framework brings an additional strategic
@@ -739,7 +739,7 @@ diagnostics, application rationalization, business–IT alignment, and digital t
 
 Therefore, the UML module complements BizDiag's business diagnostics and digital strategy capabilities by providing
 alternative UML-like representations of ArchiMate views. By overcoming Archi's lack of native multi-metamodel support,
-it enables architectural information to be visualized from different modelling perspectives, facilitating the
+it enables architectural information to be visualized from different modeling perspectives, facilitating the
 interpretation, communication, and analysis of business structures, processes, systems, and their relationships. This
 contributes to a more flexible understanding of the enterprise architecture landscape, supporting business diagnostics,
 business–IT alignment, and informed digital strategy development.
