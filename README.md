@@ -128,6 +128,10 @@ Every purchase of BizDiag-Premium™ includes 7 hours of online Enterprise Archi
 providing professional guidance and insights to help you get the most out of BizDiag-Premium. This consultation is 
 available to customers worldwide, regardless of their location.
 
+The consultation is delivered through three online sessions, focusing on helping you use BizDiag-Premium more 
+effectively, become familiar with its features and capabilities, address your specific Enterprise Architecture needs, 
+and get the greatest practical value from the software suite.
+
 ---
 
 ## Table of Contents
