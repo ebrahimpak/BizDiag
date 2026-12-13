@@ -107,6 +107,21 @@ future industry-specific intelligence capabilities.
 **Availability:** Archielectro is included in the private **BizDiag-Premium** repository and is distributed under its 
 Commercial Proprietary License. It is not part of the public BizDiag distribution.
 
+### II.ii EA6 Cube Framework
+
+BizDiag-Premium also introduces the **EA6 Cube Framework**, a proprietary Enterprise Architecture framework module
+developed for a structured, multidimensional view of EA practice. The framework brings an additional strategic
+perspective to the Premium edition, complementing the enhanced BizDiag modules and reference enterprise models with
+a focused approach to enterprise architecture assessment and transformation.
+
+<p align="center"><img src="images/E6Cube.png" alt="E6 Cube Framework for Holistic Enterprise Architecture" width="100%"></p>
+
+The EA6 Cube Framework is designed to provide a structured, multidimensional view of enterprise architecture practice. 
+It is based on the EA6 Cube concept, which organizes enterprise architecture into different domains, each representing a 
+critical aspect of enterprise architecture. The framework is intended to support architects and decision-makers in 
+assessing and transforming their enterprise architecture. The EA6 Cube Framework is an exclusive BizDiag-Premium 
+capability and is not included in the public BizDiag distribution.
+
 ---
 
 ## Table of Contents
