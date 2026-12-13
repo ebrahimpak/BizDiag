@@ -122,6 +122,12 @@ critical aspect of enterprise architecture. The framework is intended to support
 assessing and transforming their enterprise architecture. The EA6 Cube Framework is an exclusive BizDiag-Premium 
 capability and is not included in the public BizDiag distribution.
 
+### II.iii Complimentary Enterprise Architecture Consultation
+
+Every purchase of BizDiag-Premium™ includes 7 hours of online Enterprise Architecture consultation with the developer, 
+providing professional guidance and insights to help you get the most out of BizDiag-Premium. This consultation is 
+available to customers worldwide, regardless of their location.
+
 ---
 
 ## Table of Contents
