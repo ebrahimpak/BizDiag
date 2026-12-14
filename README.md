@@ -104,8 +104,11 @@ Unlike isolated demonstration diagrams, Archielectro is structured as an integra
 application, and technology architecture elements provide a reusable foundation for multiple BizDiag-Premium modules and 
 future industry-specific intelligence capabilities.
 
-**Availability:** Archielectro is included in the private **BizDiag-Premium** repository and is distributed under its 
-Commercial Proprietary License. It is not part of the public BizDiag distribution.
+> **🔒 Reference Models — Availability and Licensing**
+> 
+> Archielectro and other reference Enterprise Architecture models are exclusively available in the private 
+> **BizDiag-Premium** repository and are distributed under its Commercial Proprietary License. They are not included in 
+> the public BizDiag distribution.
 
 ### II.ii EA6 — Cube Framework
 
@@ -121,6 +124,12 @@ It is based on the EA6 Cube concept, which organizes enterprise architecture int
 critical aspect of enterprise architecture. The framework is intended to support architects and decision-makers in 
 assessing and transforming their enterprise architecture. The EA6 Cube Framework is an exclusive BizDiag-Premium 
 capability and is not included in the public BizDiag distribution.
+
+> **🔒 EA6 Cube — Additional Research Foundations**
+>
+> Beyond the cited references, the extended development of **EA6 Cube Framework** draws upon specialized academic 
+> research, advanced ontological foundations, and metamodel engineering studies. Further references and methodological 
+> foundations are reserved for the private **BizDiag-Premium** development documentation.
 
 ### II.iii Complimentary Enterprise Architecture Consultation
 
