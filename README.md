@@ -42,13 +42,21 @@ core, complemented by functionality and modules developed specifically for its c
 
 <p align="center"><img src="images/bizdiag-premium_gui.png" alt="BizDiag GUI entry point" width="100%"></p>
 
-Some modules share the same name across both editions but provide different levels of functionality. For instance, the
-`Capability_Based_Planning` module in BizDiag-Premium extends the capabilities of its open-source counterpart by
-automatically generating Excel-based data-entry files. These files provide users with a convenient, consolidated
-interface for supplying the enterprise information required by the planning process, relieving them of much of the
-cumbersome manual data-entry work within Archi, enabling them to leverage Excel's ease of use amd rapid data-entry
-features. The collected information can then be processed by the module's automation scripts to populate the
-corresponding ArchiMate model elements and generate the required to-be architectural views programmatically.
+BizDiag and BizDiag-Premium are two distinct editions of the BizDiag software suite, offering different levels of 
+functionality and capabilities. While BizDiag provides the open-source foundation, BizDiag-Premium extends it with 
+additional automation features, enhanced capabilities, optimized UX, and exclusive functionality designed to deliver 
+greater value to Enterprise Architecture practitioners.
+
+> 🔒 **Capability Based Planning Modules: Premium Edition Functionality**
+>
+> Some modules share the same name across both BizDiag and BizDiag-Premium, but provide different levels of 
+> functionality. For instance, the `Capability_Based_Planning` module in BizDiag-Premium extends the capabilities of its 
+> open-source counterpart by automatically generating Excel-based data-entry files. These files provide users with a 
+> convenient, consolidated interface for supplying the enterprise information required by the planning process, 
+> relieving them of much of the cumbersome manual data-entry work within Archi and enabling them to take advantage of 
+> Excel's ease of use and rapid data-entry capabilities. The collected information can then be processed by the module's 
+> automation scripts to populate the corresponding ArchiMate model elements and programmatically generate the required 
+> to-be architectural views.
 
 Beyond extending existing modules, BizDiag-Premium is intended to evolve into a broader digital strategy automation
 suite. New modules will progressively expand its scope beyond enterprise architecture automation, addressing
