@@ -141,6 +141,12 @@ The consultation is delivered through three online sessions, focusing on helping
 effectively, become familiar with its features and capabilities, address your specific Enterprise Architecture needs, 
 and get the greatest practical value from the software suite.
 
+> **🎁 Complimentary Consultation — BizDiag-Premium™ Exclusive**
+>
+> The **7-hour Enterprise Architecture online consultation** is included with every BizDiag-Premium™ purchase at no 
+> additional cost and is available worldwide. **This benefit is exclusive to BizDiag-Premium™ and is not included with 
+> the free BizDiag license.**
+
 ---
 
 ## Table of Contents
