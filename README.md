@@ -1986,15 +1986,28 @@ BizDiag does not replace professional Enterprise Architecture judgment or organi
 
 ## 26. Author
 
-**Author:** Ebrahim Pak, BA, MA, MSc
+**Ebrahim Pak, BA, MA, MSc**
 
-**Related Academic Qualification:** MSc in Information Technology Management – Digital Business
+**Executive Experience:** Over 24 years of experience in Chief Information Officer (CIO) roles, including approximately 
+14 years of C-suite executive leadership, with extensive involvement in corporate management, strategic planning, and 
+organizational development.
 
-**Professional Positions:** Chief Executive Officer (CEO) | Chief Information Officer (CIO)
+**Strategic Management & Business Consulting:** Extensive experience in formulating and implementing traditional and 
+digital business strategies, drawing particularly on Blue Ocean Strategy principles and Business-IT alignment. 
+Experienced in designing and developing business and revenue models aligned with corporate strategy, identifying new 
+market opportunities, and translating strategic objectives into actionable business initiatives. Also experienced in 
+providing management consultancy and strategic advisory services to small and medium-sized enterprises (SMEs).
 
-**Professional Interests:** Enterprise Architecture Intelligence; Digital Strategy; Network Programming & Distributed Computing; Artificial Intelligence; Industrial Marketing; Digital Transformation
+**Academic Background:** MSc in Information Technology Management – Digital Business, alongside academic qualifications 
+at BA and MA levels.
 
-**Project:** Creator and Solo Developer of BizDiag — Research-Driven Enterprise Architecture Intelligence for Business Diagnostics Software Suite
+**Professional Interests:** Enterprise Architecture Intelligence; Digital Strategy; Business Model Innovation; Strategic 
+Management; Digital Transformation; Artificial Intelligence; Network Programming and Distributed Computing; Industrial 
+Marketing.
+
+**Project:** Founder, Creator, and Sole Developer of BizDiag — a research-driven enterprise architecture intelligence 
+for digital strategy software suite, developed to bridge the gap between Enterprise Architecture, business strategy, 
+and actionable organizational insights.
 
 ---
 
