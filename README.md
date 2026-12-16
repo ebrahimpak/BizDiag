@@ -1623,7 +1623,7 @@ individual components, and provides a consistent working environment tailored to
 architecture and digital strategy needs.
 
 > **NOTE** For an all-in-one pre-packaged version of __`{Archi + jArchi + coArchi2 + custom splash screen + other custom plugins + BizDiag + custom BizDiag Industry Intelligence modules}`__,
-> please [contact me](mailto:ebrahimpak@mailfence.com), and I will provide you with the terms and conditions for obtaining the downloadable custom package.
+> please [contact me](mailto:ebrahimpak@mailfence.com), or - **WhatsApp:** [@BizDiag](https://wa.me/447385990306) and I will provide you with the terms and conditions for obtaining the downloadable custom package.
 
 ---
 
