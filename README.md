@@ -4,7 +4,7 @@
 
 ![Version](https://img.shields.io/badge/Version-2.0-blue.svg)
 
-<h2>Enterprise Engineering & Architecture Intelligence for Digital Strategy & Automated Business Diagnostics</h2>
+<h2>Enterprise Engineering, Architecture Intelligence & Artificial Intelligence for Digital Strategy & Automated Business Diagnostics</h2>
 
 </div>
 <br/>
