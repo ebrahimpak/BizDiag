@@ -4,7 +4,7 @@
 
 ![Version](https://img.shields.io/badge/Version-2.0-blue.svg)
 
-<h2>Enterprise Engineering & Architecture Intelligence for Digital Strategy and Automated Business Diagnostics</h2>
+<h2>Enterprise Engineering & Architecture Intelligence for Digital Strategy & Automated Business Diagnostics</h2>
 
 </div>
 <br/>
@@ -40,7 +40,9 @@ as structured data for analysis, automation, decision support, and strategy.
 BizDiag-Premium™ follows an open-core model, building upon the complete free and open-source BizDiag foundation
 (this repository) while incorporating additional proprietary scripts, enhanced modules, and new digital strategy
 capabilities. The Premium edition is not a separate or reduced product; it encompasses the full BizDiag open-source
-core, complemented by functionality and modules developed specifically for its commercial offering.
+core, complemented by functionality and modules developed specifically for its commercial offering. BizDiag-Premium™ 
+also includes three online consultation and training sessions to help customers maximize the suite's capabilities and 
+apply Enterprise Engineering and Architecture Intelligence in their day-to-day corporate management.
 
 <p align="center"><img src="images/bizdiag-premium_gui.png" alt="BizDiag GUI entry point" width="100%"></p>
 
