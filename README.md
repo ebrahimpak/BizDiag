@@ -2,6 +2,8 @@
 
 <h1>BizDiag</h1>
 
+![Version](https://img.shields.io/badge/Version-2.0-blue.svg)
+
 <h2>Research-Driven Enterprise Architecture Intelligence for Digital Strategy & Business Diagnostics</h2>
 
 </div>
@@ -1916,7 +1918,7 @@ Pak, Ebrahim. 2026. “BizDiag: Research-Driven Enterprise Architecture Intellig
 
 ### 21.4 IEEE
 
-[1] E. Pak, “BizDiag: Research-Driven Enterprise Architecture Intelligence for Digital Strategy & Business Diagnostics,” version 1.0.0, software, 2026. [Online]. Available: https://github.com/ebrahimpak/BizDiag.
+[1] E. Pak, “BizDiag: Research-Driven Enterprise Architecture Intelligence for Digital Strategy & Business Diagnostics,” version 2.0.0, software, 2026. [Online]. Available: https://github.com/ebrahimpak/BizDiag.
 
 
 The `CITATION.cff` file is the authoritative source for the project's citation metadata. If the citation information in

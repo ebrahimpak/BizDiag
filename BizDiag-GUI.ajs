@@ -15,7 +15,7 @@
  *
  * --------------------------------------------------------------------------------------------------------------------
  * @file BizDiag-GUI.ajs
- * @version 1.1
+ * @version 2.0
  *
  * This SWT launcher is the entry point to BizDiag's modules. It brings the suite
  * together under one umbrella and can be extended as additional modules are added.
