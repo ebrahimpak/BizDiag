@@ -41,8 +41,8 @@ BizDiag-Premium™ follows an open-core model, building upon the complete free a
 (this repository) while incorporating additional proprietary scripts, enhanced modules, and new digital strategy
 capabilities. The Premium edition is not a separate or reduced product; it encompasses the full BizDiag open-source
 core, complemented by functionality and modules developed specifically for its commercial offering. BizDiag-Premium™ 
-also includes three online consultation and training sessions to help customers maximize the suite's capabilities and 
-apply Enterprise Engineering and Architecture Intelligence in their day-to-day corporate management.
+also includes three online consultation and training sessions to help customers make the most of the suite's 
+capabilities and apply Enterprise Engineering and Architecture Intelligence in their day-to-day corporate management.
 
 <p align="center"><img src="images/bizdiag-premium_gui.png" alt="BizDiag GUI entry point" width="100%"></p>
 
