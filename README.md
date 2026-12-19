@@ -59,7 +59,7 @@ BizDiag-Premium, but provide different levels of functionality.
 > individually or use the Excel template. Now the user have three options for the data-entry step of CBP module: 
 > data-entry through the Properties tab of the visually-selected elements; data-entry through the 
 > automatically-generated Excel template; and data-entry directly in the supplied wizard of `CBP_Move_1_Setup.ajs` 
-> sctipt. All three options are user-friendly. However, `BizDiag` only supports the first option, while `BizDiag-Premium` 
+> script. All three options are user-friendly. However, `BizDiag` only supports the first option, while `BizDiag-Premium` 
 > provides users with all three options. The Excel template and wizard GUI provide users with a convenient, consolidated 
 > interface for supplying the enterprise information required by the planning process, relieving them of much of the 
 > cumbersome manual data-entry work within Archi and enabling them to take advantage of Excel's ease of use or rapid 
@@ -76,7 +76,7 @@ insights with strategic decision-making and the practical planning of digital in
 ### II.i Reference Enterprise Models
 
 In addition to the enhanced modules, BizDiag-Premium comprises a `ReferenceModels` subdirectory, which consists of EA 
-models in ArchiMate format, designed specifically utilizing modern EA modeling and development mythodologies and 
+models in ArchiMate format, designed specifically utilizing modern EA modeling and development methodologies and 
 frameworks, each of whose reference models represent a practical EA modeling framework. The `ReferenceModels` folder 
 will be constantly updated, and more ArchiMate Reference Models will be added to it, each demonstrating a 
 modern enterprise architecture modeling and developments framework and methodology. BizDiag-Premium users will receive 
@@ -766,7 +766,7 @@ Unlike Archi, which is primarily dedicated to ArchiMate modeling, Modelio softwa
 including UML and ArchiMate. Since version 3.6, Modelio has supported dedicated ArchiMate subprojects that can coexist 
 with UML subprojects within the same model. ArchiMate modeling was introduced through a free, dedicated plug-in and has 
 continued to be provided as an installable extension in subsequent versions. Although Modelio’s UML Profiles provide a 
-UML/ArchiMate lightweight, flexible, and dynamic shared mechanism for extending UML meta-classes through stereotypes and
+UML/ArchiMate lightweight, flexible, and dynamic shared mechanism for extending UML metaclasses through stereotypes and
 tagged values, they should not be confused with the dedicated ArchiMate metamodel. By utilizing this mechanism, a UML 
 developer can apply the profile on an existing model, even if the developer is in the middle of a project, the developer
 can use the other extension, ArchiMate. Archi, by contrast, does not natively support UML and is not designed to provide 
@@ -2005,7 +2005,7 @@ BizDiag does not replace professional Enterprise Architecture judgment or organi
 
 **Ebrahim Pak, BA, MA, MSc**
 
-**Executive Experience:** Ebrahim Pak is an AI Enterprise Enginneer, with Over 24 years of experience in Chief 
+**Executive Experience:** Ebrahim Pak is an AI Enterprise Engineer, with Over 24 years of experience in Chief 
 Information Officer (CIO) roles, including approximately 14 years of C-suite executive leadership, with extensive 
 involvement in corporate management, strategic planning, and organizational development.
 
