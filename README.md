@@ -2005,9 +2005,9 @@ BizDiag does not replace professional Enterprise Architecture judgment or organi
 
 **Ebrahim Pak, BA, MA, MSc**
 
-**Executive Experience:** Over 24 years of experience in Chief Information Officer (CIO) roles, including approximately 
-14 years of C-suite executive leadership, with extensive involvement in corporate management, strategic planning, and 
-organizational development.
+**Executive Experience:** Ebrahim Pak is an AI Enterprise Enginneer, with Over 24 years of experience in Chief 
+Information Officer (CIO) roles, including approximately 14 years of C-suite executive leadership, with extensive 
+involvement in corporate management, strategic planning, and organizational development.
 
 **Strategic Management & Business Consulting:** Extensive experience in formulating and implementing traditional and 
 digital business strategies, drawing particularly on Blue Ocean Strategy principles and Business-IT alignment. 
